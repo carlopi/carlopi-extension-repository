@@ -22,7 +22,7 @@ Its metadata and public key are at <a href=".well-known/duckdb-extension-repo.js
 
 <h2>Use it</h2>
 <pre>SET allow_extension_repositories = 'allowed';
-CREATE EXTENSION REPOSITORY myrepo WITH PREFIX '<!-- repository_url -->https://carlopi.github.io/extension-repository-template<!-- /repository_url -->';
+CREATE EXTENSION REPOSITORY myrepo WITH PREFIX '<!-- repository_url -->https://carlopi.github.io/carlopi-extension-repository<!-- /repository_url -->';
 INSTALL my_extension FROM myrepo;
 LOAD my_extension FROM myrepo;</pre>
 <p>If the publisher's domain serves a <code>.well-known/duckdb-extension-repo.json</code> pointing here, no setting is
@@ -32,10 +32,10 @@ needed: <code>CREATE EXTENSION REPOSITORY &lt;that-domain&gt;;</code>.</p>
 <p>Every extension carries an RSA-2048 signature in its footer. DuckDB pins this repository's public key when the
 repository is created and verifies each extension against it at <code>LOAD</code>.
 <code>CREATE EXTENSION REPOSITORY</code> prints the key's fingerprint, which should read:</p>
-<pre class="fp"><!-- fingerprint -->sha256:7fd8b23e24a3b49d3644e56cb4e76555f9c2f963777fddddbb357de2e40765ae<!-- /fingerprint --></pre>
+<pre class="fp"><!-- fingerprint -->sha256:8b6968590eb4f0d93b1666911bbab74573f2be13e4ef3ff2217718b4ea2d465d<!-- /fingerprint --></pre>
 
 <footer>Source, documentation and how this repository is published:
-<a href="<!-- github -->https://github.com/carlopi/extension-repository-template<!-- /github -->"><!-- github_name -->carlopi/extension-repository-template<!-- /github_name --></a>,
+<a href="<!-- github -->https://github.com/carlopi/carlopi-extension-repository<!-- /github -->"><!-- github_name -->carlopi/carlopi-extension-repository<!-- /github_name --></a>,
 made from the <a href="https://github.com/duckdb/extension-repository-template">DuckDB extension repository template</a>.</footer>
 </body>
 </html>
